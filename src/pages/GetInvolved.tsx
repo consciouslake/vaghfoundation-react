@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { getInvolved } from '../content/get-involved'
 import { SEO } from '../components/SEO'
-import { SectionHead } from '../components/SectionHead'
 import { ColourCards, type ColourCard } from '../components/ColourCards'
 import { EmailSignup } from '../components/EmailSignup'
 import { Marked } from '../components/Marked'
@@ -47,11 +46,19 @@ export default function GetInvolved() {
 
       <section className="section" id="ways-to-give">
         <div className="wrap">
-          <SectionHead
-            eyebrow={getInvolved.section.eyebrow}
-            heading="Find your way to give"
-            headingMarked={getInvolved.section.headingMarked}
-          />
+          <div className="gi-ways">
+            <div className="gi-ways__text">
+              <span className="kicker gi-ways__eyebrow">{getInvolved.section.eyebrow}</span>
+              <h2 className="gi-ways__heading">
+                Find your<br />way to<br /><span className="gi-ways__accent">give</span>
+              </h2>
+            </div>
+            <img
+              src="/images/gi-ways-illustration.png"
+              alt=""
+              className="gi-ways__img"
+            />
+          </div>
         </div>
         <ColourCards items={wayCards} label="Ways to contribute" />
       </section>
