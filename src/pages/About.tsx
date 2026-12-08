@@ -5,7 +5,6 @@ import { SEO } from '../components/SEO'
 import { SectionHead } from '../components/SectionHead'
 import { HistoryTimeline } from '../components/HistoryTimeline'
 import { ValuesGrid } from '../components/ValuesGrid'
-import { TeamTabs } from '../components/TeamTabs'
 import { FAQAccordion } from '../components/FAQAccordion'
 import { EmailSignup, EmailSignupForm } from '../components/EmailSignup'
 import { Reveal } from '../components/Reveal'
@@ -91,6 +90,20 @@ export default function About() {
         </div>
       </section>
 
+      {/* Leadership heading — moved up to sit right after "Our story"
+          and before the director spotlight band; the team cards it
+          used to introduce stay further down the page. */}
+      <section className="section--tight leadership-head">
+        <div className="wrap">
+          <SectionHead
+            eyebrow={about.team.eyebrow}
+            heading="The people behind the work"
+            headingMarked={about.team.headingMarked}
+            intro={about.team.intro}
+          />
+        </div>
+      </section>
+
       {/* Co-founder spotlight first, mirrored (portrait right, words
           left) and in amber — one of the same four pillar colours as
           the hero, so the two bands read as a pair rather than a
@@ -116,25 +129,6 @@ export default function About() {
           <ValuesGrid items={about.values.items} />
         </div>
       </section>
-
-      {/* Leadership — same reading-column width as every other
-          section on the page now; only the hero above and the
-          closing signup below stay full-bleed. */}
-      <section className="section--tight leadership-head">
-        <div className="wrap">
-          <SectionHead
-            eyebrow={about.team.eyebrow}
-            heading="The people behind the work"
-            headingMarked={about.team.headingMarked}
-            intro={about.team.intro}
-          />
-        </div>
-      </section>
-      <div className="leadership-band band band--blue about-narrow-band">
-        <div className="wrap">
-          <TeamTabs tabs={about.team.tabs} />
-        </div>
-      </div>
 
       <section className="section">
         <div className="wrap-r">

@@ -56,9 +56,6 @@ export default function Home() {
           <Link to={home.cta.btn1Href} className="btn btn--primary">
             {home.cta.btn1Text}
           </Link>
-          <Link to={home.cta.btn2Href} className="btn btn--ghost">
-            {home.cta.btn2Text}
-          </Link>
         </div>
       </EmailSignup>
     </div>

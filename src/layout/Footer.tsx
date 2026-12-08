@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { site } from '../content/site'
 import { SocialIcon } from '../components/SocialIcon'
-import { Doodle } from '../components/Doodle'
 
 const phoneTelHref = 'tel:' + site.contactPhone.replace(/[^0-9+]/g, '')
 
@@ -13,9 +12,6 @@ export function Footer() {
           <div>
             <img src={site.logoLight} alt={site.brand} className="f-logo" />
             <p className="f-tagline">{site.footerTagline}</p>
-            <Link to="/donate#donate-form" className="btn btn--donate footer-donate">
-              Donate <Doodle name="heart" />
-            </Link>
             <div className="footer-social">
               {site.socials.map((s) => (
                 <a key={s.icon} href={s.href} aria-label={s.label}>

@@ -16,16 +16,7 @@ export const getInvolved: GetInvolvedPage = {
     eyebrow: 'Ways to contribute',
     headingMarked: 'Find your <mark>way</mark> to give',
   },
-  // Ordered so the warm accent (amber, card 2) sits between the three
-  // cool ones — with 3 cards visible at a time in the carousel, that
-  // keeps every scroll position from showing an all-cool trio.
   ways: [
-    {
-      title: 'Support our cause',
-      body: 'Your generosity fuels our work. Every contribution, big or small, helps us extend nourishment, peace, learning, and care to more lives.',
-      btnText: 'Donate now',
-      btnHref: '/donate#donate-form',
-    },
     {
       title: 'Volunteer your time',
       body: 'Lend your hands and heart to our initiatives. From food distribution drives to community support efforts, your presence makes a tangible difference.',
@@ -41,6 +32,12 @@ export const getInvolved: GetInvolvedPage = {
       body: 'Are you an organization that shares our values? Let’s collaborate to create a greater collective impact.',
       btnText: 'Start a conversation',
       btnHref: '/contact#contact-form',
+    },
+    {
+      title: 'Support our cause',
+      body: 'Your generosity fuels our work. Every contribution, big or small, helps us extend nourishment, peace, learning, and care to more lives.',
+      btnText: 'Donate now',
+      btnHref: '/donate#donate-form',
     },
   ],
   emailSignup: {
