@@ -29,7 +29,6 @@ export const site: Site = {
   ],
   footerAct: [
     { label: 'Volunteer',       href: '/volunteer' },
-    { label: 'Donate',          href: '/donate' },
     { label: 'Partner with us', href: '/get-involved' },
   ],
 }

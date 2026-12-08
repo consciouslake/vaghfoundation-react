@@ -66,16 +66,6 @@ export const about: AboutPage = {
     intro: 'A small group of trustees, advisors and long-time volunteers who guide the direction of the foundation.',
     tabs: [
       {
-        label: 'Volunteers',
-        // Placeholder cards — no named volunteer roster yet, so no
-        // photos or real names here. Swap in real people as they're
-        // ready; the card renders a generic mark when photo is omitted.
-        members: Array.from({ length: 10 }, (_, i) => ({
-          name: `Volunteer ${String(i + 1).padStart(2, '0')}`,
-          role: 'Community volunteer',
-        })),
-      },
-      {
         label: 'Leaders',
         members: [
           { name: 'Dhirubhai S. Vagh', role: 'Founder',  photo: '/images/founder-dhirubhai.webp' },

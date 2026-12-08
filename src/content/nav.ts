@@ -7,7 +7,7 @@ export const nav: Nav = {
     { label: 'What we do',   href: '/what-we-do' },
     { label: 'Get involved', href: '/get-involved' },
     { label: 'Contact',      href: '/contact' },
-    { label: 'Donate',       href: '/donate', cta: true },
+    { label: 'Volunteer',    href: '/volunteer', cta: true },
   ],
   mega: [
     { label: 'Home',         href: '/',             desc: 'Vagh Foundation: compassion in action' },
